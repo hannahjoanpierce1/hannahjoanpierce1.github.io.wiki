@@ -1,6 +1,9 @@
 #Hannah Pierce
 
 ## Contact Information
+* **Phone:**(509)-XXX-1618
+* **Email:**hannah.joan@hotmail.com
+
 ###References
 
 * Michael Flint - Operations Manager at DHC
