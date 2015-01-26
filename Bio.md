@@ -4,14 +4,15 @@
 ###References
 ##Bio
 
-Start description of yourself, your major and why you chose your major.
+My name is Hannah Pierce. I am a senior at EWU and expect to graduate Spring 2015. I grew up in Burbank, WA and moved to Cheney three years ago. I work at Cavalier Automation Group as a graphic designer, creating user interfaces for cross platform applications. I love listening to Dave Matthews Band and learning about crystal healing. Nature, my boyfriend, and photography make me happy!
 
 ##Education
 
-* High School
-* College
+* Columbia Burbank High
+* Eastern Washington University
 
 ## Experience
 
-* Experience A
-* Experience B
+* Graphic Design Intern at DHC
+* Photography Intern at Dean Davis Photography
+* Graphic Designer at Cavalier Automation Group
