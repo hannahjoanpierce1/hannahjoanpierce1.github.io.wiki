@@ -3,8 +3,8 @@
 ## Contact Information
 ###References
 
-*Michael Flint - Operations Manager at DHC
-*Dean Davis - Photographer in Spokane, WA
+* Michael Flint - Operations Manager at DHC
+* Dean Davis - Photographer in Spokane, WA
 
 ##Bio
 
